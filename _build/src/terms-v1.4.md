@@ -8,7 +8,7 @@ The Terms are the rules, and are identical for every Member. Member's **License 
 
 This is a single master agreement governing every instrumental music file (each, a "Track," and collectively the "Tracks") that Producer makes available to Member and that Member acquires a license to during an active Morgan Members membership. Each Track means all files comprising such Track, individually and collectively. Schedule A is updated as Member acquires each new license and, together with these Terms, sets forth the full rights granted in and conditions of Member's use of each Track. **Schedule A is the controlling record of what Member is licensed to do with any given Track.**
 
-**Version.** These Terms are version **v1.4**, effective 12 September 2026. Each version is published at its own permanent address and is never altered once published. Every Track on Member's Schedule A records the version in force on that Track's License Date, which governs that Track for its whole term under Section 15.3.
+**Version.** These Terms are version **v1.4**, effective 12 August 2026. Each version is published at its own permanent address and is never altered once published. Every Track on Member's Schedule A records the version in force on that Track's License Date, which governs that Track for its whole term under Section 15.3.
 
 ---
 
@@ -39,7 +39,7 @@ Summary only. The cited Section controls wherever this panel differs from it.
 | Empty week | Any full week you were subscribed and nothing dropped = **one extra Bonus Beat**, automatic, from week one, and you don't have to say a word to claim it. Credited to your cycle (or the next, if it ends in the final 7 days) and **expires with that period**. Three empty months lets an annual member exit pro-rata. §4.5 |
 | One membership | There is **one membership tier** and it includes every file type: WAV, MP3, and stems on every beat. Nothing to upgrade to, nothing to choose. You are either a paid member or you are not. §1.4 |
 | Bonus Beat timing | You **earn** a Bonus Beat by completing a month as a member, and you redeem it **during the month after** the one it was earned for. So nothing accrues in your first month, and from then on each month's Bonus Beat is judged on the month just finished. It does not stack or roll over. §2.2, §2.7 |
-| Version | **v1.4**, effective 12 September 2026. §15 |
+| Version | **v1.4**, effective 12 August 2026. §15 |
 
 **Registering a release.** Add Producer to the PRO split: **50% writer** to WOLTHUIS, SAMUEL MORGAN (IPI 01233361488), **50% publisher** to MORGAN PUBLISHING (IPI 01308613274), or the exact per-Track amounts in the Producer-Side Publishing entry on Schedule A where a collaborator is named. Then set a **10% master split** to contact@morganbeats.com with your distributor. Topliners, features, and co-writers come out of **your** 50%, never Producer's. §7.4
 
@@ -481,7 +481,7 @@ For the avoidance of doubt, Samuel Wolthuis executes this Agreement solely in hi
 
 ## 15. Changes to These Terms; Versioning
 
-15.1 **Version.** These terms are version **v1.4**, effective **12 September 2026**. Producer maintains each version and its effective date, and the version in force on a Track's License Date is recorded against that Track.
+15.1 **Version.** These terms are version **v1.4**, effective **12 August 2026**. Producer maintains each version and its effective date, and the version in force on a Track's License Date is recorded against that Track.
 
 15.2 **Producer may change these terms prospectively.** Producer may amend, restate, or replace these terms from time to time. Producer shall give Member not less than **thirty (30) days'** written notice, by email to the address on file, before an amended version takes effect for Member. The notice shall identify the new version and summarize the changes.
 
