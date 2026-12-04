@@ -37,3 +37,19 @@ in the Qualifying Period that earned it. Existing members keep v1.5 (Bonus Beat 
   revoked_at + revoked_reason='surrendered_2.8' on that Qualifying Period's drop rows only.
 - Schedule A render shows Status `Surrendered`.
 - Upgrade page, welcome email, rollover pitch copy: guarantee wording for new members.
+
+## Same-day amendment, 4 Dec 2026 ~19:00 ET (folded into v1.6, not a v1.7)
+
+Morgan's instruction. Safe to amend in place ONLY because no member had joined under v1.6
+(0 subscriptions started on/after 2026-12-04; all 31 existing members pinned v1.5), so no
+Schedule A row cites the pre-amendment text. Script: _build/amend_v1_6_promo.py.
+Pre-amendment source: src/terms-v1.6.md.bak_20261204_prepromo. Do NOT repeat this once anyone
+has joined on v1.6: a change then is a new version.
+
+- 1.4: "does not vary by price" now carves out 2.2(vii).
+- NEW 2.2(vii): an Allowance Period billed at a promotional price earns no Bonus Beat where the
+  offer's checkout terms say so. Drops still licensed for life; 4.5 Silent Week uplift unaffected;
+  earning starts with the first full-price period; 2.8 never surrenders a promo period's drops.
+- Key Information "Bonus Beat timing" row: one sentence added.
+- First use: beehiiv offers "$1.20 first month WAV dec 31" and "$1.80 first month STEMS dec 31".
+- PDF rebuilt at 8.5pt base with v16 pdfcss.py, 25 pages (same as before).
